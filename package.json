@@ -1,4 +1,17 @@
 {
+  "name": "twd",
+  "version": "1.0.0",
+  "description": "Render an HTML template to a PNG image from Node.js",
+  "main": "t2i.js",
+  "scripts": {
+    "start": "node t2i.js"
+  },
+  "author": "Sébastien Paviot (https://github.com/SebastienPaviot)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SebastienPaviot/twd.git"
+  },
   "dependencies": {
     "node-html-to-image": "^5.0.0"
   }
